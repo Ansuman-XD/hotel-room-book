@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 25 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 25% 15%;
+
+    --primary: 35 85% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 65% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 35 20% 92%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 35 50% 95%;
+    --accent-foreground: 35 85% 40%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 85% 97%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 35 85% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 35 25% 97%;
+    --sidebar-foreground: 25 25% 15%;
+    --sidebar-primary: 35 85% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 65% 45%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 35 20% 88%;
+    --sidebar-ring: 35 85% 50%;
+
+    --chart-1: 35 85% 50%;
+    --chart-2: 200 65% 45%;
+    --chart-3: 145 60% 40%;
+    --chart-4: 280 65% 55%;
+    --chart-5: 25 15% 45%;
+
+    --sidebar: 35 25% 97%;
+
+    --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Cormorant Garamond', ui-serif, Georgia, serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+    --shadow-2xs: 0 1px 2px 0 hsl(35 20% 20% / 0.03);
+    --shadow-xs: 0 1px 3px 0 hsl(35 20% 20% / 0.04);
+    --shadow-sm: 0 2px 4px 0 hsl(35 20% 20% / 0.06);
+    --shadow: 0 4px 8px -2px hsl(35 20% 20% / 0.08);
+    --shadow-md: 0 6px 16px -4px hsl(35 20% 20% / 0.1);
+    --shadow-lg: 0 12px 24px -8px hsl(35 20% 20% / 0.12);
+    --shadow-xl: 0 20px 40px -12px hsl(35 20% 20% / 0.15);
+    --shadow-2xl: 0 32px 64px -16px hsl(35 20% 20% / 0.2);
+
+    --gradient-hero: linear-gradient(135deg, hsl(35 85% 50%) 0%, hsl(25 90% 45%) 100%);
+    --gradient-ocean: linear-gradient(135deg, hsl(200 65% 45%) 0%, hsl(210 70% 40%) 100%);
+    --gradient-warm: linear-gradient(180deg, hsl(35 50% 95%) 0%, hsl(40 33% 98%) 100%);
+
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+  }
+
+  .dark {
+    --background: 25 20% 8%;
+    --foreground: 35 20% 95%;
+
+    --card: 25 15% 12%;
+    --card-foreground: 35 20% 95%;
+
+    --popover: 25 15% 12%;
+    --popover-foreground: 35 20% 95%;
+
+    --primary: 35 90% 55%;
+    --primary-foreground: 25 25% 10%;
+
+    --secondary: 200 55% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 25 10% 20%;
+    --muted-foreground: 35 15% 65%;
+
+    --accent: 35 40% 18%;
+    --accent-foreground: 35 90% 55%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 85% 97%;
+
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 35 90% 55%;
+
+    --sidebar-background: 25 15% 10%;
+    --sidebar-foreground: 35 20% 95%;
+    --sidebar-primary: 35 90% 55%;
+    --sidebar-primary-foreground: 25 25% 10%;
+    --sidebar-accent: 200 55% 50%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 25 15% 20%;
+    --sidebar-ring: 35 90% 55%;
+
+    --chart-1: 35 90% 55%;
+    --chart-2: 200 55% 50%;
+    --chart-3: 145 55% 45%;
+    --chart-4: 280 60% 60%;
+    --chart-5: 35 15% 55%;
+
+    --sidebar: 25 15% 12%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
